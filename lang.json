@@ -1,0 +1,1130 @@
+{
+  "app": {
+    "title": {
+      "ar": "نظام الإدارة المركزي - SK",
+      "fr": "Système de Gestion Centralisé - SK"
+    },
+    "subtitle": {
+      "ar": "مرحباً بك في نظام الإدارة المركزي",
+      "fr": "Bienvenue dans le système de gestion centralisé"
+    }
+  },
+  "search": {
+    "placeholder": {
+      "ar": "ابحث في جوجل أو اسأل Gemini...",
+      "fr": "Rechercher sur Google ou demander à Gemini..."
+    },
+    "google_btn": {
+      "ar": "بحث Google",
+      "fr": "Recherche Google"
+    },
+    "gemini_btn": {
+      "ar": "اسأل Gemini",
+      "fr": "Demander à Gemini"
+    }
+  },
+  "modules": {
+    "inventory": {
+      "ar": "المخزن",
+      "fr": "Stock"
+    },
+    "milk": {
+      "ar": "الحليب",
+      "fr": "Lait"
+    },
+    "people": {
+      "ar": "الأفراد",
+      "fr": "Personnes"
+    },
+    "fleet": {
+      "ar": "الصيانة",
+      "fr": "Maintenance"
+    },
+    "settings": {
+      "ar": "الإعدادات",
+      "fr": "Paramètres"
+    },
+    "about": {
+      "ar": "حول البرنامج",
+      "fr": "À propos"
+    },
+    "exit": {
+      "ar": "خروج",
+      "fr": "Quitter"
+    },
+    "account": {
+      "ar": "كشف الحساب",
+      "fr": "Relevé de compte"
+    },
+    "billing": {
+      "ar": "الفوترة",
+      "fr": "Facturation"
+    }
+  },
+  "language": {
+    "label": {
+      "ar": "اللغة:",
+      "fr": "Langue:"
+    },
+    "arabic": {
+      "ar": "العربية",
+      "fr": "Arabe"
+    },
+    "french": {
+      "ar": "الفرنسية",
+      "fr": "Français"
+    }
+  },
+  "messages": {
+    "file_not_found": {
+      "ar": "الملف غير موجود",
+      "fr": "Fichier introuvable"
+    },
+    "search_empty": {
+      "ar": "الرجاء إدخال نص للبحث",
+      "fr": "Veuillez entrer un texte à rechercher"
+    }
+  },
+  "about": {
+    "title": {
+      "ar": "حول البرنامج",
+      "fr": "À propos"
+    },
+    "version": {
+      "ar": "الإصدار:",
+      "fr": "Version:"
+    },
+    "developer": {
+      "ar": "المطور:",
+      "fr": "Développeur:"
+    },
+    "description": {
+      "ar": "نظام إدارة مركزي شامل لإدارة المخزون، الحليب، الأفراد، والصيانة",
+      "fr": "Système de gestion centralisé complet pour la gestion des stocks, du lait, des personnes et de la maintenance"
+    }
+  },
+  "inventory": {
+    "title": {
+      "ar": "نظام إدارة المخزون - SK",
+      "fr": "Système de Gestion des Stocks - SK"
+    },
+    "total_items": {
+      "ar": "إجمالي المواد:",
+      "fr": "Total articles:"
+    },
+    "total_value": {
+      "ar": "إجمالي القيمة:",
+      "fr": "Valeur totale:"
+    },
+    "low_stock": {
+      "ar": "مواد منخفضة:",
+      "fr": "Stock faible:"
+    },
+    "item_info": {
+      "ar": "بيانات المادة",
+      "fr": "Informations sur l'article"
+    },
+    "category": {
+      "ar": "القسم",
+      "fr": "Catégorie"
+    },
+    "maintenance": {
+      "ar": "مخزن الصيانة",
+      "fr": "Stock de maintenance"
+    },
+    "agriculture": {
+      "ar": "مخزن المواد الفلاحية",
+      "fr": "Stock agricole"
+    },
+    "item_name": {
+      "ar": "اسم المادة",
+      "fr": "Nom de l'article"
+    },
+    "quantity": {
+      "ar": "الكمية",
+      "fr": "Quantité"
+    },
+    "price": {
+      "ar": "السعر",
+      "fr": "Prix"
+    },
+    "min_qty": {
+      "ar": "الحد الأدنى",
+      "fr": "Quantité minimale"
+    },
+    "unit": {
+      "ar": "الوحدة",
+      "fr": "Unité"
+    },
+    "supplier": {
+      "ar": "المورد",
+      "fr": "Fournisseur"
+    },
+    "stock_operations": {
+      "ar": "عمليات المخزون",
+      "fr": "Opérations de stock"
+    },
+    "item": {
+      "ar": "المادة",
+      "fr": "Article"
+    },
+    "car_number": {
+      "ar": "رقم السيارة",
+      "fr": "Numéro de voiture"
+    },
+    "farmer_name": {
+      "ar": "اسم الفلاح",
+      "fr": "Nom de l'agriculteur"
+    },
+    "stock_in": {
+      "ar": "دخول (شراء)",
+      "fr": "Entrée (achat)"
+    },
+    "stock_out": {
+      "ar": "خروج (بيع)",
+      "fr": "Sortie (vente)"
+    },
+    "actions": {
+      "ar": "إجراءات",
+      "fr": "Actions"
+    },
+    "add_item": {
+      "ar": "إضافة مادة",
+      "fr": "Ajouter article"
+    },
+    "update_item": {
+      "ar": "تحديث المادة",
+      "fr": "Mettre à jour l'article"
+    },
+    "clear_form": {
+      "ar": "مسح النموذج",
+      "fr": "Effacer le formulaire"
+    },
+    "search": {
+      "ar": "بحث",
+      "fr": "Recherche"
+    },
+    "search_placeholder": {
+      "ar": "ابحث باسم المادة...",
+      "fr": "Rechercher par nom d'article..."
+    },
+    "refresh": {
+      "ar": "تحديث",
+      "fr": "Actualiser"
+    },
+    "edit": {
+      "ar": "تعديل",
+      "fr": "Modifier"
+    },
+    "delete": {
+      "ar": "حذف",
+      "fr": "Supprimer"
+    },
+    "export": {
+      "ar": "تصدير",
+      "fr": "Exporter"
+    },
+    "warning": {
+      "ar": "تحذير",
+      "fr": "Avertissement"
+    },
+    "error": {
+      "ar": "خطأ",
+      "fr": "Erreur"
+    },
+    "success": {
+      "ar": "نجاح",
+      "fr": "Succès"
+    },
+    "select_item": {
+      "ar": "الرجاء اختيار المادة",
+      "fr": "Veuillez sélectionner l'article"
+    },
+    "enter_qty": {
+      "ar": "الرجاء إدخال الكمية",
+      "fr": "Veuillez entrer la quantité"
+    },
+    "enter_car_number": {
+      "ar": "الرجاء إدخال رقم السيارة",
+      "fr": "Veuillez entrer le numéro de voiture"
+    },
+    "enter_farmer_name": {
+      "ar": "الرجاء إدخال اسم الفلاح",
+      "fr": "Veuillez entrer le nom de l'agriculteur"
+    },
+    "car_not_registered": {
+      "ar": "رقم السيارة غير مسجل في نظام الصيانة",
+      "fr": "Numéro de voiture non enregistré dans le système de maintenance"
+    },
+    "farmer_not_registered": {
+      "ar": "اسم الفلاح غير مسجل في نظام الحليب",
+      "fr": "Nom de l'agriculteur non enregistré dans le système laitier"
+    },
+    "item_not_found": {
+      "ar": "المادة غير موجودة في المخزون",
+      "fr": "Article non trouvé dans le stock"
+    },
+    "insufficient_stock": {
+      "ar": "الكمية المطلوبة أكبر من المتاحة",
+      "fr": "Quantité demandée supérieure à la quantité disponible"
+    },
+    "required_fields": {
+      "ar": "الرجاء ملء الحقول المطلوبة (اسم المادة، الكمية، السعر)",
+      "fr": "Veuillez remplir les champs obligatoires (nom de l'article, quantité, prix)"
+    },
+    "invalid_number": {
+      "ar": "الرجاء إدخال رقم صحيح",
+      "fr": "Veuillez entrer un nombre valide"
+    },
+    "confirm_delete": {
+      "ar": "تأكيد الحذف",
+      "fr": "Confirmer la suppression"
+    },
+    "delete_confirm_msg": {
+      "ar": "هل أنت متأكد من حذف",
+      "fr": "Êtes-vous sûr de vouloir supprimer"
+    },
+    "select_to_edit": {
+      "ar": "الرجاء تحديد مادة للتعديل",
+      "fr": "Veuillez sélectionner un article à modifier"
+    },
+    "select_to_delete": {
+      "ar": "الرجاء تحديد مادة للحذف",
+      "fr": "Veuillez sélectionner un article à supprimer"
+    },
+    "added_successfully": {
+      "ar": "تمت الإضافة بنجاح",
+      "fr": "Ajouté avec succès"
+    },
+    "updated_successfully": {
+      "ar": "تم التحديث بنجاح",
+      "fr": "Mis à jour avec succès"
+    },
+    "deleted_successfully": {
+      "ar": "تم الحذف بنجاح",
+      "fr": "Supprimé avec succès"
+    },
+    "exported_successfully": {
+      "ar": "تم تصدير البيانات إلى",
+      "fr": "Données exportées vers"
+    },
+    "stock_in_success": {
+      "ar": "تم إضافة",
+      "fr": "Ajouté"
+    },
+    "stock_out_success": {
+      "ar": "تم إخراج",
+      "fr": "Sorti"
+    }
+  },
+  "milk": {
+    "title": {
+      "ar": "نظام توريد الحليب المتكامل - SK",
+      "fr": "Système de Fourniture de Lait Intégré - SK"
+    },
+    "register_farmer": {
+      "ar": "تسجيل فلاح جديد",
+      "fr": "Enregistrer un nouvel agriculteur"
+    },
+    "farmer_name": {
+      "ar": "اسم الفلاح",
+      "fr": "Nom de l'agriculteur"
+    },
+    "zone": {
+      "ar": "المنطقة (الزون)",
+      "fr": "Zone"
+    },
+    "save_farmer": {
+      "ar": "حفظ الفلاح",
+      "fr": "Enregistrer l'agriculteur"
+    },
+    "edit": {
+      "ar": "تعديل",
+      "fr": "Modifier"
+    },
+    "delete": {
+      "ar": "حذف",
+      "fr": "Supprimer"
+    },
+    "supply_registration": {
+      "ar": "--- تسجيل توريد ---",
+      "fr": "--- Enregistrement de fourniture ---"
+    },
+    "farmer_id": {
+      "ar": "ID الفلاح (اضغط على الجدول للنسخ)",
+      "fr": "ID agriculteur (cliquez sur le tableau pour copier)"
+    },
+    "quantity": {
+      "ar": "الكمية (لتر)",
+      "fr": "Quantité (L)"
+    },
+    "price_per_liter": {
+      "ar": "سعر اللتر",
+      "fr": "Prix par litre"
+    },
+    "item_from_stock": {
+      "ar": "مادة من المخزن (اختياري)",
+      "fr": "Article du stock (optionnel)"
+    },
+    "complete_supply": {
+      "ar": "إتمام التوريد وكشف الحساب",
+      "fr": "Terminer la fourniture et relevé de compte"
+    },
+    "farmers_record": {
+      "ar": "سجل الفلاحين (البحث)",
+      "fr": "Registre des agriculteurs (Recherche)"
+    },
+    "search_placeholder": {
+      "ar": "ابحث بالاسم أو الزون...",
+      "fr": "Rechercher par nom ou zone..."
+    },
+    "id": {
+      "ar": "ID",
+      "fr": "ID"
+    },
+    "name": {
+      "ar": "الاسم",
+      "fr": "Nom"
+    },
+    "zone_column": {
+      "ar": "الزون",
+      "fr": "Zone"
+    },
+    "archive": {
+      "ar": "الأرشيف",
+      "fr": "Archives"
+    },
+    "warning": {
+      "ar": "تنبيه",
+      "fr": "Avertissement"
+    },
+    "error": {
+      "ar": "خطأ",
+      "fr": "Erreur"
+    },
+    "success": {
+      "ar": "نجاح",
+      "fr": "Succès"
+    },
+    "enter_name_zone": {
+      "ar": "يرجى إدخال اسم الفلاح والمنطقة",
+      "fr": "Veuillez entrer le nom de l'agriculteur et la zone"
+    },
+    "farmer_exists": {
+      "ar": "يوجد فلاح بنفس الاسم والمنطقة بالفعل!",
+      "fr": "Un agriculteur avec le même nom et la même zone existe déjà!"
+    },
+    "farmer_registered": {
+      "ar": "تم تسجيل الفلاح بنجاح",
+      "fr": "L'agriculteur a été enregistré avec succès"
+    },
+    "registration_error": {
+      "ar": "حدث خطأ أثناء التسجيل",
+      "fr": "Erreur lors de l'enregistrement"
+    },
+    "select_farmer_edit": {
+      "ar": "يرجى اختيار فلاح من الجدول للتعديل",
+      "fr": "Veuillez sélectionner un agriculteur du tableau pour modifier"
+    },
+    "edit_farmer_data": {
+      "ar": "تعديل بيانات الفلاح",
+      "fr": "Modifier les données de l'agriculteur"
+    },
+    "name_label": {
+      "ar": "الاسم:",
+      "fr": "Nom:"
+    },
+    "zone_label": {
+      "ar": "المنطقة (الزون):",
+      "fr": "Zone:"
+    },
+    "save_changes": {
+      "ar": "حفظ التعديلات",
+      "fr": "Enregistrer les modifications"
+    },
+    "another_farmer_exists": {
+      "ar": "يوجد فلاح آخر بنفس الاسم والمنطقة!",
+      "fr": "Un autre agriculteur avec le même nom et la même zone existe!"
+    },
+    "farmer_updated": {
+      "ar": "تم تعديل بيانات الفلاح بنجاح",
+      "fr": "Les données de l'agriculteur ont été modifiées avec succès"
+    },
+    "select_farmer_delete": {
+      "ar": "يرجى اختيار فلاح من الجدول للحذف",
+      "fr": "Veuillez sélectionner un agriculteur du tableau pour supprimer"
+    },
+    "cannot_delete": {
+      "ar": "لا يمكن حذف هذا الفلاح لأنه لديه",
+      "fr": "Impossible de supprimer cet agriculteur car il a"
+    },
+    "supply_transactions": {
+      "ar": "عملية توريد مسجلة",
+      "fr": "transactions enregistrées"
+    },
+    "delete_first": {
+      "ar": "يرجى حذف العمليات أولاً",
+      "fr": "Veuillez supprimer les transactions d'abord"
+    },
+    "confirm_delete": {
+      "ar": "تأكيد الحذف",
+      "fr": "Confirmer la suppression"
+    },
+    "sure_delete_farmer": {
+      "ar": "هل أنت متأكد من حذف الفلاح",
+      "fr": "Êtes-vous sûr de vouloir supprimer l'agriculteur"
+    },
+    "irreversible": {
+      "ar": "هذا الإجراء لا يمكن التراجع عنه",
+      "fr": "Cette action est irréversible"
+    },
+    "farmer_deleted": {
+      "ar": "تم حذف الفلاح بنجاح",
+      "fr": "L'agriculteur a été supprimé avec succès"
+    },
+    "select_farmer_first": {
+      "ar": "يرجى اختيار فلاح من الجدول أولاً",
+      "fr": "Veuillez sélectionner un agriculteur du tableau d'abord"
+    },
+    "enter_quantity": {
+      "ar": "يرجى إدخال الكمية",
+      "fr": "Veuillez entrer la quantité"
+    },
+    "enter_price": {
+      "ar": "يرجى إدخال سعر اللتر",
+      "fr": "Veuillez entrer le prix par litre"
+    },
+    "quantity_positive": {
+      "ar": "الكمية يجب أن تكون أكبر من صفر",
+      "fr": "La quantité doit être supérieure à zéro"
+    },
+    "price_positive": {
+      "ar": "السعر يجب أن يكون أكبر من صفر",
+      "fr": "Le prix doit être supérieur à zéro"
+    },
+    "enter_valid_numbers": {
+      "ar": "يرجى إدخال أرقام صحيحة للكمية والسعر",
+      "fr": "Veuillez entrer des nombres valides pour la quantité et le prix"
+    },
+    "unexpected_error": {
+      "ar": "حدث خطأ غير متوقع",
+      "fr": "Une erreur inattendue s'est produite"
+    },
+    "farmer_report": {
+      "ar": "كشف حساب الفلاح",
+      "fr": "Relevé de compte de l'agriculteur"
+    },
+    "farmer_zone": {
+      "ar": "الفلاح",
+      "fr": "Agriculteur"
+    },
+    "zone_label_report": {
+      "ar": "المنطقة",
+      "fr": "Zone"
+    },
+    "transactions_count": {
+      "ar": "عدد المعاملات",
+      "fr": "Nombre de transactions"
+    },
+    "total_quantity": {
+      "ar": "إجمالي الكمية",
+      "fr": "Quantité totale"
+    },
+    "liter": {
+      "ar": "لتر",
+      "fr": "L"
+    },
+    "date": {
+      "ar": "التاريخ",
+      "fr": "Date"
+    },
+    "quantity_column": {
+      "ar": "الكمية (لتر)",
+      "fr": "Quantité (L)"
+    },
+    "price_column": {
+      "ar": "السعر",
+      "fr": "Prix"
+    },
+    "total_column": {
+      "ar": "الإجمالي",
+      "fr": "Total"
+    },
+    "item_column": {
+      "ar": "المادة",
+      "fr": "Article"
+    },
+    "edit_transaction": {
+      "ar": "تعديل المعاملة",
+      "fr": "Modifier la transaction"
+    },
+    "delete_transaction": {
+      "ar": "حذف المعاملة",
+      "fr": "Supprimer la transaction"
+    },
+    "total_due": {
+      "ar": "إجمالي المستحقات",
+      "fr": "Total dû"
+    },
+    "select_transaction_delete": {
+      "ar": "يرجى اختيار معاملة من الجدول للحذف",
+      "fr": "Veuillez sélectionner une transaction du tableau pour supprimer"
+    },
+    "sure_delete_transaction": {
+      "ar": "هل أنت متأكد من حذف المعاملة",
+      "fr": "Êtes-vous sûr de vouloir supprimer cette transaction"
+    },
+    "transaction_deleted": {
+      "ar": "تم حذف المعاملة بنجاح",
+      "fr": "La transaction a été supprimée avec succès"
+    },
+    "delete_error": {
+      "ar": "حدث خطأ أثناء الحذف",
+      "fr": "Erreur lors de la suppression"
+    },
+    "select_transaction_edit": {
+      "ar": "يرجى اختيار معاملة من الجدول للتعديل",
+      "fr": "Veuillez sélectionner une transaction du tableau pour modifier"
+    },
+    "edit_transaction_title": {
+      "ar": "تعديل المعاملة",
+      "fr": "Modifier la transaction"
+    },
+    "edit_transaction_data": {
+      "ar": "تعديل بيانات المعاملة",
+      "fr": "Modifier les données de la transaction"
+    },
+    "date_label": {
+      "ar": "التاريخ:",
+      "fr": "Date:"
+    },
+    "quantity_label": {
+      "ar": "الكمية (لتر):",
+      "fr": "Quantité (L):"
+    },
+    "price_label": {
+      "ar": "السعر:",
+      "fr": "Prix:"
+    },
+    "item_label": {
+      "ar": "المادة:",
+      "fr": "Article:"
+    },
+    "transaction_updated": {
+      "ar": "تم تعديل المعاملة بنجاح",
+      "fr": "La transaction a été modifiée avec succès"
+    },
+    "enter_valid_number": {
+      "ar": "يرجى إدخال أرقام صحيحة",
+      "fr": "Veuillez entrer des nombres valides"
+    },
+    "monthly_export": {
+      "ar": "تصدير شهري",
+      "fr": "Export mensuel"
+    },
+    "export_success": {
+      "ar": "تم تصدير كشوف الشهر بنجاح",
+      "fr": "Les relevés du mois ont été exportés avec succès"
+    },
+    "file": {
+      "ar": "الملف",
+      "fr": "Fichier"
+    },
+    "will_delete_old": {
+      "ar": "سيتم الآن حذف المعاملات القديمة وبدء تسجيل جديد",
+      "fr": "Les anciennes transactions seront maintenant supprimées et un nouvel enregistrement commencera"
+    },
+    "new_month_started": {
+      "ar": "تم بدء تسجيل جديد للشهر القادم",
+      "fr": "Nouvel enregistrement commencé pour le mois prochain"
+    },
+    "old_transactions_deleted": {
+      "ar": "تم حذف المعاملات القديمة مع الاحتفاظ ببيانات الفلاحين",
+      "fr": "Anciennes transactions supprimées tout en conservant les données des agriculteurs"
+    },
+    "delete_old_error": {
+      "ar": "حدث خطأ أثناء حذف المعاملات القديمة",
+      "fr": "Erreur lors de la suppression des anciennes transactions"
+    },
+    "export_error": {
+      "ar": "حدث خطأ أثناء التصدير",
+      "fr": "Erreur lors de l'exportation"
+    },
+    "archive_title": {
+      "ar": "الأرشيف - كشوف الفلاحين",
+      "fr": "Archives - Relevés des agriculteurs"
+    },
+    "monthly_archive": {
+      "ar": "الأرشيف الشهري",
+      "fr": "Archives mensuelles"
+    },
+    "no_archive": {
+      "ar": "لا يوجد أرشيف محفوظ بعد",
+      "fr": "Aucune archive enregistrée pour le moment"
+    },
+    "open": {
+      "ar": "فتح",
+      "fr": "Ouvrir"
+    },
+    "word_file": {
+      "ar": "ملف Word",
+      "fr": "Fichier Word"
+    },
+    "archive_content": {
+      "ar": "محتوى",
+      "fr": "Contenu"
+    },
+    "no_files": {
+      "ar": "لا يوجد ملفات في هذا المجلد",
+      "fr": "Aucun fichier dans ce dossier"
+    },
+    "file_not_found": {
+      "ar": "الملف غير موجود",
+      "fr": "Fichier introuvable"
+    },
+    "language_label": {
+      "ar": "اللغة:",
+      "fr": "Langue:"
+    },
+    "arabic": {
+      "ar": "العربية",
+      "fr": "Arabe"
+    },
+    "french": {
+      "ar": "الفرنسية",
+      "fr": "Français"
+    }
+  },
+  "people": {
+    "title": {
+      "ar": "نظام إدارة الأفراد - SK",
+      "fr": "Système de Gestion des Personnes - SK"
+    },
+    "subtitle": {
+      "ar": "نظام إدارة الأفراد",
+      "fr": "Système de gestion des personnes"
+    },
+    "total_staff": {
+      "ar": "إجمالي الموظفين:",
+      "fr": "Total employés:"
+    },
+    "active_staff": {
+      "ar": "الموظفون النشطون:",
+      "fr": "Employés actifs:"
+    },
+    "total_salary": {
+      "ar": "إجمالي الرواتب:",
+      "fr": "Total salaires:"
+    },
+    "staff_info": {
+      "ar": "بيانات الموظف",
+      "fr": "Informations employé"
+    },
+    "full_name": {
+      "ar": "الاسم الكامل",
+      "fr": "Nom complet"
+    },
+    "position": {
+      "ar": "المنصب",
+      "fr": "Poste"
+    },
+    "base_salary": {
+      "ar": "الراتب الأساسي",
+      "fr": "Salaire de base"
+    },
+    "payment_type": {
+      "ar": "نوع الدفع",
+      "fr": "Type de paiement"
+    },
+    "phone": {
+      "ar": "رقم الهاتف",
+      "fr": "Numéro de téléphone"
+    },
+    "email": {
+      "ar": "البريد الإلكتروني",
+      "fr": "Email"
+    },
+    "address": {
+      "ar": "العنوان",
+      "fr": "Adresse"
+    },
+    "username": {
+      "ar": "اسم المستخدم",
+      "fr": "Nom d'utilisateur"
+    },
+    "password": {
+      "ar": "كلمة المرور",
+      "fr": "Mot de passe"
+    },
+    "status": {
+      "ar": "الحالة",
+      "fr": "Statut"
+    },
+    "active": {
+      "ar": "نشط",
+      "fr": "Actif"
+    },
+    "inactive": {
+      "ar": "غير نشط",
+      "fr": "Inactif"
+    },
+    "on_leave": {
+      "ar": "إجازة",
+      "fr": "En congé"
+    },
+    "actions": {
+      "ar": "إجراءات",
+      "fr": "Actions"
+    },
+    "add_employee": {
+      "ar": "إضافة موظف جديد",
+      "fr": "Ajouter nouvel employé"
+    },
+    "update_employee": {
+      "ar": "تحديث بيانات الموظف",
+      "fr": "Mettre à jour employé"
+    },
+    "clear_form": {
+      "ar": "مسح النموذج",
+      "fr": "Effacer le formulaire"
+    },
+    "search": {
+      "ar": "بحث",
+      "fr": "Recherche"
+    },
+    "search_placeholder": {
+      "ar": "ابحث بالاسم أو المنصب...",
+      "fr": "Rechercher par nom ou poste..."
+    },
+    "all": {
+      "ar": "الكل",
+      "fr": "Tous"
+    },
+    "refresh": {
+      "ar": "تحديث",
+      "fr": "Actualiser"
+    },
+    "edit": {
+      "ar": "تعديل",
+      "fr": "Modifier"
+    },
+    "delete": {
+      "ar": "حذف",
+      "fr": "Supprimer"
+    },
+    "export": {
+      "ar": "تصدير",
+      "fr": "Exporter"
+    },
+    "payslip": {
+      "ar": "بطاقة الخلاص",
+      "fr": "Fiche de paie"
+    },
+    "id": {
+      "ar": "ID",
+      "fr": "ID"
+    },
+    "name": {
+      "ar": "الاسم",
+      "fr": "Nom"
+    },
+    "role": {
+      "ar": "المنصب",
+      "fr": "Poste"
+    },
+    "salary": {
+      "ar": "الراتب",
+      "fr": "Salaire"
+    },
+    "warning": {
+      "ar": "تحذير",
+      "fr": "Avertissement"
+    },
+    "error": {
+      "ar": "خطأ",
+      "fr": "Erreur"
+    },
+    "success": {
+      "ar": "نجاح",
+      "fr": "Succès"
+    },
+    "select_employee_edit": {
+      "ar": "الرجاء تحديد موظف للتعديل",
+      "fr": "Veuillez sélectionner un employé à modifier"
+    },
+    "select_employee_delete": {
+      "ar": "الرجاء تحديد موظف للحذف",
+      "fr": "Veuillez sélectionner un employé à supprimer"
+    },
+    "confirm_delete": {
+      "ar": "تأكيد الحذف",
+      "fr": "Confirmer la suppression"
+    },
+    "delete_confirm_msg": {
+      "ar": "هل أنت متأكد من حذف",
+      "fr": "Êtes-vous sûr de vouloir supprimer"
+    },
+    "deleted_successfully": {
+      "ar": "تم حذف الموظف بنجاح",
+      "fr": "Employé supprimé avec succès"
+    },
+    "exported_successfully": {
+      "ar": "تم تصدير البيانات إلى",
+      "fr": "Données exportées vers"
+    },
+    "select_employee_payslip": {
+      "ar": "الرجاء تحديد موظف لاستخراج بطاقة الخلاص",
+      "fr": "Veuillez sélectionner un employé pour la fiche de paie"
+    },
+    "employee_not_found": {
+      "ar": "لم يتم العثور على الموظف",
+      "fr": "Employé introuvable"
+    },
+    "payslip_created": {
+      "ar": "تم إنشاء بطاقة الخلاص بنجاح",
+      "fr": "Fiche de paie créée avec succès"
+    },
+    "saved_in": {
+      "ar": "تم الحفظ في:",
+      "fr": "Enregistré dans:"
+    },
+    "required_fields": {
+      "ar": "الرجاء ملء الحقول المطلوبة (الاسم، المنصب، الراتب)",
+      "fr": "Veuillez remplir les champs obligatoires (nom, poste, salaire)"
+    },
+    "enter_valid_salary": {
+      "ar": "الرجاء إدخال راتب صحيح",
+      "fr": "Veuillez entrer un salaire valide"
+    },
+    "saved_successfully": {
+      "ar": "تم حفظ الموظف بنجاح",
+      "fr": "Employé enregistré avec succès"
+    },
+    "updated_successfully": {
+      "ar": "تم تحديث بيانات الموظف بنجاح",
+      "fr": "Données de l'employé mises à jour avec succès"
+    },
+    "load_error": {
+      "ar": "حدث خطأ في تحميل البيانات:",
+      "fr": "Erreur lors du chargement des données:"
+    },
+    "salary_slip_title": {
+      "ar": "بطاقة خلاص الموظف",
+      "fr": "Fiche de paie de l'employé"
+    },
+    "employee_info": {
+      "ar": "معلومات الموظف",
+      "fr": "Informations employé"
+    },
+    "salary_info": {
+      "ar": "معلومات الرواتب",
+      "fr": "Informations salariales"
+    },
+    "net_salary": {
+      "ar": "صافي الراتب",
+      "fr": "Salaire net"
+    },
+    "hire_date": {
+      "ar": "تاريخ التعيين",
+      "fr": "Date d'embauche"
+    },
+    "issue_date": {
+      "ar": "تاريخ الإصدار",
+      "fr": "Date d'émission"
+    }
+  },
+  "fleet": {
+    "title": {
+      "ar": "إدارة الصيانة والحسابات - SK",
+      "fr": "Gestion de la Maintenance et des Comptes - SK"
+    },
+    "vehicle_registration": {
+      "ar": "تسجيل السيارات",
+      "fr": "Enregistrement des Véhicules"
+    },
+    "plate_number": {
+      "ar": "رقم اللوحة",
+      "fr": "Numéro d'immatriculation"
+    },
+    "model": {
+      "ar": "الموديل",
+      "fr": "Modèle"
+    },
+    "year": {
+      "ar": "السنة",
+      "fr": "Année"
+    },
+    "owner": {
+      "ar": "المالك",
+      "fr": "Propriétaire"
+    },
+    "register_vehicle": {
+      "ar": "تسجيل سيارة",
+      "fr": "Enregistrer véhicule"
+    },
+    "view_vehicles": {
+      "ar": "عرض السيارات",
+      "fr": "Voir les véhicules"
+    },
+    "vehicle": {
+      "ar": "السيارة",
+      "fr": "Véhicule"
+    },
+    "labor_cost": {
+      "ar": "أجرة اليد العاملة",
+      "fr": "Coût de la main-d'œuvre"
+    },
+    "part_name": {
+      "ar": "اسم القطعة",
+      "fr": "Nom de la pièce"
+    },
+    "quantity": {
+      "ar": "العدد",
+      "fr": "Quantité"
+    },
+    "part_price": {
+      "ar": "سعر القطعة",
+      "fr": "Prix de la pièce"
+    },
+    "source": {
+      "ar": "المصدر",
+      "fr": "Source"
+    },
+    "from_stock": {
+      "ar": "من المخزن",
+      "fr": "Du stock"
+    },
+    "outside_stock": {
+      "ar": "خارج المخزن",
+      "fr": "Hors stock"
+    },
+    "save_operation": {
+      "ar": "حفظ العملية",
+      "fr": "Enregistrer l'opération"
+    },
+    "edit_operation": {
+      "ar": "تعديل العملية",
+      "fr": "Modifier l'opération"
+    },
+    "delete_operation": {
+      "ar": "حذف العملية",
+      "fr": "Supprimer l'opération"
+    },
+    "date": {
+      "ar": "التاريخ",
+      "fr": "Date"
+    },
+    "item": {
+      "ar": "المركبة",
+      "fr": "Véhicule"
+    },
+    "labor": {
+      "ar": "اليد العاملة",
+      "fr": "Main-d'œuvre"
+    },
+    "part": {
+      "ar": "القطعة",
+      "fr": "Pièce"
+    },
+    "qty": {
+      "ar": "العدد",
+      "fr": "Qté"
+    },
+    "price": {
+      "ar": "الثمن",
+      "fr": "Prix"
+    },
+    "total": {
+      "ar": "الإجمالي",
+      "fr": "Total"
+    },
+    "status": {
+      "ar": "الحالة",
+      "fr": "Statut"
+    },
+    "warning": {
+      "ar": "تحذير",
+      "fr": "Avertissement"
+    },
+    "error": {
+      "ar": "خطأ",
+      "fr": "Erreur"
+    },
+    "success": {
+      "ar": "نجاح",
+      "fr": "Succès"
+    },
+    "info": {
+      "ar": "معلومات",
+      "fr": "Information"
+    },
+    "confirm": {
+      "ar": "تأكيد",
+      "fr": "Confirmer"
+    },
+    "enter_plate": {
+      "ar": "الرجاء إدخال رقم اللوحة",
+      "fr": "Veuillez entrer le numéro d'immatriculation"
+    },
+    "plate_registered": {
+      "ar": "رقم اللوحة مسجل مسبقاً",
+      "fr": "Numéro d'immatriculation déjà enregistré"
+    },
+    "registered_successfully": {
+      "ar": "تم تسجيل السيارة بنجاح",
+      "fr": "Véhicule enregistré avec succès"
+    },
+    "no_vehicles": {
+      "ar": "لا توجد سيارات مسجلة",
+      "fr": "Aucun véhicule enregistré"
+    },
+    "registered_vehicles": {
+      "ar": "السيارات المسجلة",
+      "fr": "Véhicules enregistrés"
+    },
+    "select_vehicle": {
+      "ar": "الرجاء اختيار السيارة",
+      "fr": "Veuillez sélectionner le véhicule"
+    },
+    "vehicle_not_found": {
+      "ar": "السيارة غير موجودة",
+      "fr": "Véhicule introuvable"
+    },
+    "select_operation": {
+      "ar": "الرجاء اختيار عملية للتعديل",
+      "fr": "Veuillez sélectionner une opération à modifier"
+    },
+    "data_loaded": {
+      "ar": "تم تحميل البيانات. قم بالتعديل ثم اضغط 'حفظ العملية'",
+      "fr": "Données chargées. Modifiez puis cliquez sur 'Enregistrer l'opération'"
+    },
+    "select_to_delete": {
+      "ar": "الرجاء اختيار عملية للحذف",
+      "fr": "Veuillez sélectionner une opération à supprimer"
+    },
+    "delete_confirm": {
+      "ar": "هل أنت متأكد من حذف هذه العملية؟",
+      "fr": "Êtes-vous sûr de vouloir supprimer cette opération ?"
+    },
+    "deleted_successfully": {
+      "ar": "تم حذف العملية بنجاح",
+      "fr": "Opération supprimée avec succès"
+    },
+    "saved_successfully": {
+      "ar": "تم الحفظ. التكلفة الإجمالية:",
+      "fr": "Enregistré. Coût total:"
+    },
+    "updated_successfully": {
+      "ar": "تم تحديث العملية. التكلفة الإجمالية:",
+      "fr": "Opération mise à jour. Coût total:"
+    },
+    "invalid_number": {
+      "ar": "يرجى إدخال بيانات رقمية صحيحة",
+      "fr": "Veuillez entrer des données numériques valides"
+    },
+    "error_occurred": {
+      "ar": "حدث خطأ:",
+      "fr": "Une erreur s'est produite:"
+    }
+  }
+}

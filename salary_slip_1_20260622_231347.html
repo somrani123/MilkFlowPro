@@ -1,0 +1,98 @@
+
+                <html dir="rtl">
+                <head>
+                    <meta charset="UTF-8">
+                    <title>بطاقة خلاص - كريم</title>
+                    <style>
+                        body { font-family: Arial, sans-serif; margin: 0; padding: 20px; background: #f5f5f5; }
+                        .container { max-width: 800px; margin: 0 auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 0 20px rgba(0,0,0,0.1); }
+                        .header { text-align: center; border-bottom: 3px solid #3498DB; padding-bottom: 20px; margin-bottom: 30px; }
+                        .header h1 { color: #2C3E50; margin: 0; font-size: 28px; }
+                        .header p { color: #7F8C8D; margin: 10px 0 0 0; }
+                        .info-section { background: #ECF0F1; padding: 20px; border-radius: 8px; margin-bottom: 20px; }
+                        .info-section h2 { color: #3498DB; margin-top: 0; font-size: 20px; border-bottom: 2px solid #BDC3C7; padding-bottom: 10px; }
+                        .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-top: 15px; }
+                        .info-item { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid #BDC3C7; }
+                        .info-item:last-child { border-bottom: none; }
+                        .label { font-weight: bold; color: #2C3E50; }
+                        .value { color: #34495E; }
+                        .salary-section { background: #27AE60; color: white; padding: 25px; border-radius: 8px; text-align: center; margin-top: 20px; }
+                        .salary-section h2 { margin: 0 0 10px 0; font-size: 24px; }
+                        .salary-amount { font-size: 36px; font-weight: bold; margin: 10px 0; }
+                        .footer { text-align: center; margin-top: 30px; padding-top: 20px; border-top: 2px solid #BDC3C7; color: #7F8C8D; }
+                        @media print { body { background: white; } .container { box-shadow: none; } button { display: none; } }
+                    </style>
+                </head>
+                <body>
+                    <div class="container">
+                        <div class="header">
+                            <h1>بطاقة خلاص الموظف</h1>
+                            <p>Salary Slip / Fiche de Paie</p>
+                        </div>
+                        
+                        <div class="info-section">
+                            <h2>معلومات الموظف</h2>
+                            <div class="info-grid">
+                                <div class="info-item">
+                                    <span class="label">الاسم الكامل:</span>
+                                    <span class="value">كريم</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="label">المنصب:</span>
+                                    <span class="value">تقني </span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="label">رقم الهاتف:</span>
+                                    <span class="value">50510922</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="label">البريد الإلكتروني:</span>
+                                    <span class="value">-</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="label">العنوان:</span>
+                                    <span class="value">السمران 8173</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="label">الحالة:</span>
+                                    <span class="value">غير نشط</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="info-section">
+                            <h2>معلومات الرواتب</h2>
+                            <div class="info-grid">
+                                <div class="info-item">
+                                    <span class="label">الراتب الأساسي:</span>
+                                    <span class="value">600.00</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="label">نوع الدفع:</span>
+                                    <span class="value">شاك</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="label">تاريخ التعيين:</span>
+                                    <span class="value">active</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="label">تاريخ الإصدار:</span>
+                                    <span class="value">2026-06-22</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="salary-section">
+                            <h2>صافي الراتب</h2>
+                            <div class="salary-amount">600.00</div>
+                        </div>
+                        
+                        <div class="footer">
+                            <p>نظام إدارة الأفراد - SK</p>
+                            <p>2026-06-22 23:13:47</p>
+                        </div>
+                    </div>
+                    <button onclick="window.print()" style="display: block; margin: 20px auto; padding: 15px 30px; font-size: 16px; cursor: pointer; background: #3498DB; color: white; border: none; border-radius: 5px;">طباعة | Print</button>
+                </body>
+                </html>
+                
